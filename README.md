@@ -18,13 +18,6 @@ I enjoy building practical software—from backend systems and developer tools t
 | **DataExport** | Generic object export, configurable CSV/XLSX, typed Excel cells, and stream-based output. | [GitHub](https://github.com/Shahriyor187/DataExport) · [NuGet](https://www.nuget.org/packages/DataExport/2.1.0) |
 | **ExcelExportKit** | Worksheet selection, typed JSON, formatted PDF/Word output, and batch conversions. | [GitHub](https://github.com/Shahriyor187/ExcelExportKit) · [NuGet](https://www.nuget.org/packages/ExcelExportKit/2.1.0) |
 
-### Tech I work with
-
-- **Backend:** C#, ASP.NET Core, Entity Framework Core, REST APIs, SignalR
-- **Data:** PostgreSQL, SQL Server
-- **Infrastructure:** Linux, Nginx, Cloudflare, GitHub Actions
-- **Currently learning:** Networking, cybersecurity, and software architecture
-
 ### Beyond code
 
 I'm interested in how software can solve real problems, especially in education. I also enjoy contributing to the .NET open-source ecosystem and learning how systems work under the hood.
